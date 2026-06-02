@@ -1,0 +1,174 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #111;
+  color: #eee;
+}
+
+header {
+  background: #800000;
+  color: #f5c518;
+  text-align: center;
+  padding: 10px;
+}
+
+header img {
+  width: 100%;
+  max-height: 200px;
+  margin-top: 10px;
+  object-fit: contain;
+}
+
+nav {
+  background: #333;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+}
+nav ul li {
+  margin: 10px 15px;
+}
+nav ul li a {
+  color: #eee;
+  text-decoration: none;
+  padding: 10px;
+}
+nav ul li a:hover {
+  background: #f5c518;
+  color: #111;
+  border-radius: 5px;
+}
+
+.layout {
+  display: flex;
+  padding: 20px;
+}
+.layout main {
+  flex: 2;
+  margin: 0 20px;
+  text-align: center;
+}
+.sidebar {
+  flex: 1;
+  background: #222;
+  padding: 15px;
+  border-radius: 5px;
+}
+.sidebar ul {
+  list-style: none;
+}
+
+.cast {
+  margin-bottom: 20px;
+  align-items: center;
+}
+.cast ul {
+  list-style: none;
+}
+.cast li {
+  display: flex;
+  align-items: center;
+  margin: 10px 0;
+}
+.cast img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  margin-left: 10px;
+  border-radius: 5px;
+  border: 2px solid #f5c518;
+}
+
+.reviews {
+  background: #333;
+  color: #f5c518;
+  padding: 15px;
+  margin: 20px;
+  border-radius: 5px;
+  font-style: italic;
+  text-align: center;
+}
+
+.formBtn {
+  display: block;            
+  padding: 10px 20px;        
+  margin: 20px auto;         
+  cursor: pointer;
+  border-radius: 5px;
+  background: #444;
+  color: white;
+}
+.formBtn:hover {
+  background: #f5c518;
+  color: #111;
+}
+.popup {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 400px;        
+  height: auto;        
+  background-color: #454545;
+  padding: 20px;       
+  border: 2px solid black;
+  border-radius: 8px;
+}
+
+.popup input,
+.popup select {
+  width: 100%;
+  padding: 8px;
+  margin: 8px auto;
+  border: 1px solid black;
+}
+.popup button {
+  margin: 5px;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.popup button:hover {
+  background: #f5c518;
+  color: #111;
+}
+
+.dark {
+  background: #121212;
+  color: white;
+}
+.dark header,
+.dark nav,
+.dark footer {
+  background: black;
+}
+.dark main {
+  background: #1e1e1e;
+}
+.dark aside {
+  background: #2c2c2c;
+}
+.dark .reviews {
+  background: #1e1e1e;
+  border-left-color: #f5c518;
+}
+.dark .popup {
+  background: #222;
+  color: #eee;
+}
+.dark .popup input,
+.dark .popup select {
+  background: #333;
+  color: #eee;
+  border: 1px solid #555;
+}

@@ -1,69 +1,119 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Instagram</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: linear-gradient(to right, #feda75, #fa7e1e, #d62976, #962fbf);
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-        }
-
-        .box {
-            background-color: white;
-            width: 300px;
-            padding: 25px;
-            text-align: center;
-            border-radius: 5px;
-        }
-
-        .logo {
-            width: 150px;
-            margin-bottom: 20px;
-        }
-
-        input {
-            width: 90%;
-            padding: 8px;
-            margin: 5px 0;
-        }
-
-        button {
-            width: 95%;
-            padding: 8px;
-            background-color: #3897f0;
-            color: white;
-            border: none;
-            margin-top: 10px;
-        }
-
-        a {
-            color: #d62976;
-            text-decoration: none;
-            font-weight: bold;
-        }
-    </style>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Bin Roye Movie Website</title>
+	<link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<div class="box">
+<header>
+	<h1>Bin Roye</h1>
+	<p>A tale of love, loss and destiny</p>
+	<button onclick="darkMode()">Dark Mode</button>
+	<img src="bin roye.jpg">
+</header>
 
-    <img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram Logo">
+<nav>
+	<ul>
+		<li><a href="#">HOME</a></li>
+		<li><a href="#">STORY</a></li>
+		<li><a href="#">CAST</a></li>
+		<li><a href="#">GALLERY</a></li>
+		<li><a href="#">REVIEWS</a></li>
+	</ul>
+</nav>
 
-    <input type="text" placeholder="Username or Email"><br>
-    <input type="password" placeholder="Password"><br>
+<div class="layout">
 
-    <button>Log In</button>
+	<aside class="sidebar">
+		<h2>Quick Links</h2>
+		<ul>
+			<li>Trailer</li>
+			<li>Behind The Scenes</li>
+			<li>Songs</li>
+		</ul>
+	</aside>
 
-    <div class="signup">
-        Don't have an account? <a href="#">Sign up</a>
-    </div>
+	<main>
+
+		<div class="story">
+			<h2>Story</h2>
+			<p>
+			The movie follows the story of Saba who is deeply in love with her cousin.
+			However, fate changes everything when life takes an unexpected turn.
+			</p>
+		</div>
+
+		<div class="cast">
+			<h2>Cast</h2>
+			<ul>
+				<li>Mahira Khan as Saba <br>
+				<img src="binroye cast.png" alt="Mahira Khan"></li>
+
+				<li>Humayun Saeed as Irtiza</li>
+				<li>Armeena Khan as Saman</li>
+			</ul>
+		</div>
+
+	</main>
+
+	<aside class="sidebar">
+		<h2>Movie Facts</h2>
+		<p>Release Year: 2015</p>
+		<p>Director: Momina Duraid & Shehzad Kashmiri</p>
+		<p>Genre: Romantic Drama</p>
+		<p>Language: Urdu</p>
+	</aside>
 
 </div>
+
+<div class="reviews">
+	<h2>Reviews</h2>
+	<p>A beautifully shot film with soulful music and emotional depth ~ Sana Khan</p>
+	<p>The visuals were amazing. I loved all the actors, and the story was great but they kinda stretched it ~ Bilal Shaikh</p>
+</div>
+
+<footer>
+	<p>© 2026 Bin Roye Movie Website</p>
+</footer>
+
+
+<button class="formBtn" onclick="openForm()">Book your tickets here!</button>
+
+<div id="bookingForm" class="popup">
+
+<form action="index.php" method="POST">
+
+<input type="text" id="name" name="name">
+
+<input type="email" id="email" name="email">
+
+<input type="number" id="tickets" name="tickets">
+
+
+<label>Select Show Time:</label><br>
+
+<select id="time" name="time">
+	<option value="">Select Time</option>
+	<option>12:00 PM</option>
+	<option>3:00 PM</option>
+	<option>6:00 PM</option>
+	<option>9:00 PM</option>
+</select><br><br>
+
+<button type="submit">Confirm Booking</button>
+
+<button type="button" onclick="closeForm()">Close</button>
+
+</form>
+
+</div>
+</div>
+<script src="script.js"></script>
+
 
 </body>
 </html>
